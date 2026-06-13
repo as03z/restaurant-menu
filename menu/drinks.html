@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drinks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Restaurant</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="appetizer.html">Appetizers</a></li>
+        <li><a href="mains.html">Main Dishes</a></li>
+        <li><a href="deserts.html">Desserts</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+    </ul>
+</nav>
+
+<section>
+
+<h2>Drinks</h2>
+
+<div class="menu-container">
+
+<div class="menu-card"
+ onclick="openModal('Pepsi', 'Pepsi/Miranda/7up.')">
+<img src="images/pepsi.jpg">
+<p>Pepsi</p>
+<span>$2</span>
+</div>
+
+<div class="menu-card"
+ onclick="openModal('Water', 'Fresh water.')">
+<img src="images/glass.jpg">
+<p>Water</p>
+<span>$1</span>
+</div>
+
+</div>
+
+</section>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-text"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

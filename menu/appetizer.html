@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appetizers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Restaurant</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="appetizer.html">Appetizers</a></li>
+        <li><a href="mains.html">Main Dishes</a></li>
+        <li><a href="deserts.html">Desserts</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+    </ul>
+</nav>
+
+<section>
+
+<h2>Appetizers</h2>
+
+<div class="menu-container">
+
+<div class="menu-card"
+ onclick="openModal('Hommos', 'A traditional Middle Eastern dip made from chickpeas, tahini, and lemon.')">
+<img src="images/hommos.webp">
+<p>Hommos</p>
+<span>$2</span>
+</div>
+
+<div class="menu-card"
+ onclick="openModal('Tabbouleh', 'Fresh parsley salad with tomatoes, bulgur, and lemon.')">
+<img src="images/tabbouleh.jfif">
+<p>Tabbouleh</p>
+<span>$4</span>
+</div>
+
+<div class="menu-card"
+ onclick="openModal('Fattoush', 'A vibrant salad with mixed greens, tomatoes, cucumbers, and crispy pita chips.')">
+<img src="images/fattoush.jfif">
+<p>Fattoush</p>
+<span>$5</span>
+</div>
+
+</section>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-text"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

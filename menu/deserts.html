@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Desserts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Restaurant</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="appetizer.html">Appetizers</a></li>
+        <li><a href="mains.html">Main Dishes</a></li>
+        <li><a href="deserts.html">Desserts</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+    </ul>
+</nav>
+
+<section>
+
+<h2>Desserts</h2>
+
+<div class="menu-container">
+
+<div class="menu-card"
+ onclick="openModal('halawet el jibn', 'A sweet cheese pastry soaked in sugar syrup and topped with pistachios.')">
+<img src="images/halawet el jibn.jfif">
+<p>Halawet El Jibn</p>
+<span>$6</span>
+</div>
+
+<div class="menu-card"  
+ onclick="openModal('brownies', 'Rich and fudgy chocolate brownies.')">
+
+<img src="images/brownies.jfif">
+<p>Brownies</p>
+<span>$5</span>
+</div>
+
+</div>
+
+</section>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-text"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
